@@ -19,7 +19,7 @@ You can obtain the complete list of options by running `rvtest --help`.
 
                 --pheno : specify phenotype file
         --inverseNormal : transform phenotype like normal distribution
---useResidualAsPhenotype: fit covariate ~ phenotype, use residual to replace
+    --useResidualAsPhenotype: fit covariate ~ phenotype, use residual to replace
                           phenotype
                --mpheno : specify which phenotype column to read (default: 1)
            --pheno-name : specify which phenotype column to read by header
