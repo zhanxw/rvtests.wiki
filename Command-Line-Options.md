@@ -1,7 +1,4 @@
-# Rvtests Command Line Option
-
-
-You can also obtain this by running `rvtest --help`.
+You can obtain the complete list of options by running `rvtest --help`.
 
 
 ## Basic Input/Output
