@@ -1,4 +1,4 @@
-Rvtests Command Line Option
+# Rvtests Command Line Option
 
 
 You can also obtain this by running `rvtest --help`.
