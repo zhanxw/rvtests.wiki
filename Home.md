@@ -1,1 +1,3 @@
-Welcome to the rvtests wiki!
+Rvtests Wiki
+
+[Command line options](https://github.com/zhanxw/rvtests/wiki/Command-Line-Options)
