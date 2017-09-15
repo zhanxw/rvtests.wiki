@@ -1,4 +1,4 @@
-Feel free to cite our work: 
+Please consider citing our work:
 
 Xiaowei Zhan, Youna Hu, Bingshan Li, Goncalo R. Abecasis, and Dajiang J. Liu
 
