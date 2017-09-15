@@ -72,7 +72,7 @@ You can obtain the complete list of options by running `rvtest --help`.
                --burden : cmc, zeggini, mb, exactCMC, rarecover, cmat, cmcWald
                    --vt : cmc, zeggini, mb, skat
                --kernel : SKAT, KBAC
-                 --meta : score, cov, dominant, recessive, dominantCov, recessiveCov
+                 --meta : score, cov, dominant, recessive
 
 ## Family-based Models
               --kinship : Specify a kinship file for autosomal analysis, use
