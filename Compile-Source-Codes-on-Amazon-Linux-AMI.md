@@ -1,7 +1,7 @@
 
 # Compile on [Amazon Linux AMI](https://aws.amazon.com/amazon-linux-ami/)
 
-(Edited on September 15, 2017)
+(Edited on September 15, 2017, based on Amazon Linux AMI release 2017.03)
 
 Log in to your amazon instance, and run the following commands:
 
@@ -26,4 +26,3 @@ If you encounter problems related to memory, for example, “virtual memory exha
 After compilation, the executable file can be found under `rvtests/executable`.
 You can start with:  
 `rvtests/executable --help`
-
