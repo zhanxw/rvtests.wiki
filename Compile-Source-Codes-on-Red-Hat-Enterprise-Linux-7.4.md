@@ -26,3 +26,13 @@ Then obtain RVTESTS source codes and compile:
 After compilation, the executable file can be found under `rvtests/executable`.
 You can start with:  
 `rvtests/executable --help`
+
+
+If you encounter problems related to memory, please try to allocate more swap space and compile again.
+
+    # allocate swap space
+    sudo dd if=/dev/zero of=/mnt/1GB.swap count=1024 bs=1M
+    sudo mkswap /mnt/1GB.swap
+    sudo swapon /mnt/1GB.swap
+    # compile again
+    make STATIC_FLAG=""
