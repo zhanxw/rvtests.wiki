@@ -10,8 +10,8 @@ Enter the following commands to install prerequisite software and libraries:
       wget \
       bzip2 \
       gcc \
-      g++ \
-      gfortran \
+      gcc-c++ \
+      gcc-gfortran \
       make \
       git \
       zlib-devel
